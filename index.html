@@ -48,6 +48,21 @@ section p{font-size:1.025rem;margin-top:13px;color:#293f52}
 footer{padding:24px 0 36px;gap:10px 24px;flex-wrap:wrap;font-size:.86rem;justify-content:space-between;color:#526578}
 footer a{min-height:44px;display:inline-flex;align-items:center}
 @media(max-width:530px){nav{padding:13px 0}.brand{font-size:1.06rem;gap:7px}.brand svg{width:25px}.switch a,.switch span{font-size:.82rem;padding:8px 10px}dl{gap:12px 23px;padding-bottom:23px}.kicker{margin-top:21px}h1{margin:5px 0 19px}.body{padding-top:23px}section{padding:23px 0}section h2{gap:9px}section p,.lead{font-size:1rem;line-height:1.81}.lead{padding-left:13px}}
+@media screen{
+ @supports not (aspect-ratio:1 / 1){
+  .wrap{padding-left:5%;padding-right:5%;word-wrap:break-word}
+  nav,.brand,dl,section h2,footer{gap:0}
+  .brand{margin:4px 10px 4px 0}
+  .brand svg{margin-right:7px}
+  .switch{margin:4px 0}
+  dl{padding-bottom:12px}
+  dl div{min-width:0;max-width:100%;margin:0 22px 12px 0}
+  dl div:last-child{margin-right:0}
+  dd a{word-break:break-word}
+  section h2 span{margin-right:9px}
+  footer a{margin-left:0;margin-right:12px}
+ }
+}
 @media print{body{border:0}body,header,.switch{background:#fff}*{color:#142435!important}.switch,footer a{display:none}#en,#zh-Hant,#en:target ~ #zh-Hant{display:block}.wrap{max-width:none;padding:0}#zh-Hant{break-before:page}h2{break-after:avoid}section p,dd{font-size:10.5pt}section{padding:12pt 0}p{orphans:3;widows:3}}
 </style>
 </head>
